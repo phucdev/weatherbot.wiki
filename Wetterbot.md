@@ -66,7 +66,7 @@ Dafür benutzen wir das python-telegram-bot Modul: https://github.com/python-tel
 Der Wetterbot ist unter http://telegram.me/phucbot erreichbar.
 
 Mockup als Telegram-Bot
-![Wetterbot Mockup](https://raw.githubusercontent.com/phucdev/weatherbot/master/iOS%20Mockup.png)
+![Wetterbot Mockup](https://raw.githubusercontent.com/phucdev/weatherbot/master/Telegram-Mockup.jpg)
 
 #### StanfordNERTagger
 Um den Ort aus dem User-Input zu identifizieren, wird der StanfordNERTagger (Named Entity Recognizer) verwendet.
